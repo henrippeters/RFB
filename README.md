@@ -19,3 +19,5 @@ Os três projetos técnicos da Receita, com endereços e revisões fixadas, est�
 ## Atualização
 
 O agente diário do Codex consulta as fontes primárias, acompanha alterações, retificações e revogações e amplia a carga histórica. Cada alteração deve conservar o link, as datas disponíveis e o histórico da redação. Onde houver apenas referência, abra o documento oficial antes de citar. Consulte o histórico Git para reproduzir a pesquisa.
+
+O [índice da coleta de 2 de dezembro de 2026](edicoes/2026-12-02.zip) contém 116.305 registros únicos em JSONL, agrupados pelo período de publicação. Cada registro inclui `urlVisualizacao` para abrir o ato no sistema oficial.
