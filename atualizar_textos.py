@@ -1,0 +1,86 @@
+"""Coleta textos da consulta externa do SIJUT. Execute depois de atualizar_indice.py."""
+import argparse
+import datetime as dt
+import gzip
+import hashlib
+import json
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BASE = "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato"
+TODAY = dt.date.today().isoformat()
+
+def save(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(path)
+
+def collect(row):
+    ident = int(row["idAto"])
+    view = "vigente" if str(row.get("vigente")) == "1" else "original"
+    url = f"{BASE}/{ident}/visao/{view}"
+    with urllib.request.urlopen(url, timeout=30) as response:
+        raw = response.read()
+    doc = json.loads(raw)
+    if doc.get("idAto") != ident or not doc.get("internet") or not doc.get("publicado"):
+        raise ValueError("Identidade ou disponibilidade publica divergente")
+    if not doc.get("outrosSegmentos"):
+        raise ValueError("Sem segmentos de texto na resposta")
+    folder = ROOT / "textos" / str(int(row["anoAto"]))
+    save(folder / f"{ident}.json.gz", gzip.compress(raw, mtime=0))
+    heading = doc.get("epigrafeCompleta") or str(ident)
+    lines = [f"# {heading}", "", f"[Consulta oficial]({row['urlVisualizacao']})",
+             "", f"Visão solicitada ao SIJUT: {view}. Consulta em {TODAY}.",
+             "", "Os segmentos abaixo seguem a ordem da resposta oficial. O JSON ao lado preserva as anotações, o histórico e as referências a anexos.", ""]
+    for segment in [*doc.get("ementas", []), *doc["outrosSegmentos"]]:
+        value = segment.get("textoIntegra")
+        if segment.get("omitir") or not value:
+            continue
+        # Texto literal dentro de blocos recuados preserva a marcacao oficial sem executar HTML.
+        if segment.get("tachado"):
+            lines.extend(["Segmento tachado na fonte.", ""])
+        lines.extend(["    " + line for line in value.splitlines()] + [""])
+    save(folder / f"{ident}.md", "\n".join(lines).encode())
+    return dict(consulta=TODAY, fonte=url, sha256=hashlib.sha256(raw).hexdigest(),
+                integridade_informada=doc.get("integro"), visao=view)
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--limite", default=150, type=int)
+    args = parser.parse_args()
+    state_path = ROOT / "coleta-textos.json"
+    state = json.loads(state_path.read_bytes()) if state_path.exists() else {}
+    rows = {}
+    for file in (ROOT / "indice").glob("*.jsonl"):
+        for line in file.open(encoding="utf8"):
+            row = json.loads(line)
+            rows[str(row["idAto"])] = row
+    if not rows:
+        raise SystemExit("Indice ausente")
+    def priority(key):
+        meta = state.get(key, {})
+        row = rows[key]
+        text = (row["ementa"] or "").casefold()
+        topic = any(term in text for term in ("split payment", "liquidação financeira", "irpf", "irpj", "imposto sobre a renda", "imposto seletivo", "contribuição sobre bens e serviços", "reforma tributária"))
+        code = row["tipoAto"]["siglaTipoAto"]
+        return (meta.get("tentativa", ""), key not in ("57670","81268"), not topic, code not in ("IN","Ato Conj.","Res."), -int(row["anoAto"] or 0), -int(key))
+    ok = 0
+    for key in sorted(rows, key=priority)[:args.limite]:
+        meta = state.setdefault(key, {})
+        try:
+            meta.update(collect(rows[key]))
+            meta.pop("erro", None)
+            ok += 1
+        except (ValueError, OSError) as err:
+            meta["erro"] = str(err)
+        meta["tentativa"] = TODAY
+        time.sleep(0.25)
+    save(state_path, (json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode())
+    print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
+    if not ok:
+        raise SystemExit("Nenhum texto obtido. Conferir o relatorio de falhas.")
+if __name__ == "__main__":
+    main()

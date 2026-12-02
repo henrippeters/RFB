@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - atualizar_indice.py
+      - atualizar_textos.py
       - .github/workflows/indice.yml
   schedule:
     - cron: '21 10 * * *'
@@ -31,5 +32,18 @@ jobs:
           git add indice cobertura.json
           if ! git diff --cached --quiet; then
             git commit -m "Atualizar índice oficial e contagem de cobertura"
+            git push
+          fi
+      - name: Arquivar textos oficiais por prioridade
+        env:
+          LOTE: ${{ github.event_name == 'push' && '18' || '300' }}
+        run: python3 atualizar_textos.py --limite "$LOTE"
+      - name: Publicar textos e relatório da coleta
+        if: ${{ !cancelled() && hashFiles('coleta-textos.json') != '' }}
+        run: |
+          git add coleta-textos.json
+          if test -d textos; then git add textos; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Arquivar respostas oficiais e registrar cobertura dos textos"
             git push
           fi
