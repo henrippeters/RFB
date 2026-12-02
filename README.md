@@ -1,5 +1,7 @@
 # Brasil · Receita Federal
 
+[Buscar por IRPF, IRPJ, reforma do consumo e split payment](TEMAS.md).
+
 Base de pesquisa tributária federal, organizada pelo emissor e pelo tema. Consulte o [catálogo inicial](catalogo.json) para abrir cada fonte. A data de consulta registra quando a referência foi localizada. A vigência e os efeitos devem ser apurados para o período de apuração e o dispositivo pesquisado.
 
 | Área | Abrangência |
