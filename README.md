@@ -12,9 +12,9 @@ Base de pesquisa tributária federal, organizada pelo emissor e pelo tema. Consu
 
 ## Fontes e alcance inicial
 
-A pesquisa começa no [Sistema Normas da Receita](https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action), com conferência no DOU. Para leis e decretos federais, use o texto do Planalto. A Receita pode regulamentar ou aplicar um diploma editado por outro órgão. O catálogo preserva essa autoria. A carga inicial reúne referências selecionadas e aponta para o inteiro teor hospedado pelos órgãos. A reconciliação exaustiva do histórico do SIJUT por espécie e ano está pendente.
+A pesquisa começa no [Sistema Normas da Receita](https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action), com conferência no DOU. Para leis e decretos federais, use o texto do Planalto. A Receita pode regulamentar ou aplicar um diploma editado por outro órgão. O catálogo preserva essa autoria. A carga inicial reúne referências selecionadas e aponta para o inteiro teor hospedado pelos órgãos. Em 02/12/2026 a coleta local reconciliou 116.305 identificadores únicos com os 116.305 resultados da consulta pública, incluindo outros emissores. O índice contém metadados, ementas e links. Para reproduzir, execute `python atualizar_indice.py`. A rotina confere duplicatas e totais, grava JSONL por período em `indice/` e resume a execução em `cobertura.json`. O atributo `vigente` reproduz o indicador da fonte. Para a data do fato, confira o dispositivo e a produção de efeitos.
 
-Os três projetos em `tecnico/` acompanham a calculadora do regime regular, a do Simples Nacional e o gerador de DANFSe. São implementações de referência. Para obter o código das versões indicadas, clone com `git clone --recurse-submodules https://github.com/henrippeters/RFB.git`.
+Os três projetos técnicos da Receita, com endereços e revisões fixadas, estão em [fontes-tecnicas.json](fontes-tecnicas.json).
 
 ## Atualização
 
