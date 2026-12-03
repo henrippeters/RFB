@@ -7,6 +7,7 @@ import json
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -70,20 +71,33 @@ def main():
         return (meta.get("tentativa", ""), key not in ("57670","81268"), not topic, code not in ("IN","Ato Conj.","Res."), -int(row["anoAto"] or 0), -int(key))
     ok = 0
     blocked = None
-    for key in sorted(rows, key=priority)[:args.limite]:
-        meta = state.setdefault(key, {})
+    def attempt(key):
         try:
-            meta.update(collect(rows[key]))
-            meta.pop("erro", None)
-            ok += 1
+            return collect(rows[key]), None
         except (ValueError, OSError) as err:
-            meta["erro"] = str(err)
-            if isinstance(err, urllib.error.HTTPError) and err.code in (403, 429, 503):
+            return None, err
+
+    keys = sorted((key for key in rows if state.get(key, {}).get("tentativa") != TODAY), key=priority)[:args.limite]
+    if not keys:
+        print("Fila do dia concluída.")
+        return
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for offset in range(0, len(keys), 4):
+            group = keys[offset:offset + 4]
+            for key, (record, err) in zip(group, pool.map(attempt, group)):
+                meta = state.setdefault(key, {})
                 meta["tentativa"] = TODAY
-                blocked = str(err)
+                if err is None:
+                    meta.update(record)
+                    meta.pop("erro", None)
+                    ok += 1
+                else:
+                    meta["erro"] = str(err)
+                    if getattr(err, "code", None) in (403, 429, 503):
+                        blocked = str(err)
+            if blocked:
                 break
-        meta["tentativa"] = TODAY
-        time.sleep(0.25)
+            time.sleep(0.25)
     save(state_path, (json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode())
     print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
     if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)

@@ -7,7 +7,7 @@ on:
       - atualizar_textos.py
       - .github/workflows/indice.yml
   schedule:
-    - cron: '21 */2 * * *'
+    - cron: '21 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -39,13 +39,15 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-      - name: Coletar e publicar dois lotes sequenciais
+      - name: Coletar e publicar lotes com gravação incremental
         shell: bash
         env:
           LOTE: ${{ hashFiles('coleta-textos.json') != '' && '300' || '18' }}
         run: |
           set -euo pipefail
-          for lote in 1 2; do
+          lotes=2
+          if (( $(date -u +%s) < $(date -u -d '2026-12-04 19:00 UTC' +%s) )); then lotes=36; fi
+          for lote in $(seq 1 "$lotes"); do
             status=0
             python3 atualizar_textos.py --limite "$LOTE" || status=$?
             git add coleta-textos.json
@@ -56,4 +58,5 @@ jobs:
               git push origin HEAD:main
             fi
             if [[ "$status" != 0 ]]; then exit "$status"; fi
+            
           done
