@@ -51,6 +51,7 @@ jobs:
             status=0
             python3 atualizar_textos.py --limite "$LOTE" || status=$?
             git add coleta-textos.json
+            if test -f cobertura-textos.json; then git add cobertura-textos.json; fi
             if test -d textos; then git add textos; fi
             if ! git diff --cached --quiet; then
               git commit -m "Registrar coleta SIJUT e pendências do lote $lote"

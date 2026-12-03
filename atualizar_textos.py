@@ -99,6 +99,17 @@ def main():
                 break
             time.sleep(0.25)
     save(state_path, (json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode())
+    active = [state.get(key, {}) for key in rows]
+    with_hash = sum(bool(item.get("sha256")) for item in active)
+    coverage = {
+        "consulta": TODAY,
+        "atos_no_indice": len(rows),
+        "respostas_com_segmentos_e_hash": with_hash,
+        "sem_resposta_arquivada": len(rows) - with_hash,
+        "ultima_tentativa_com_erro": sum(bool(item.get("erro")) for item in active),
+        "interrupcao_da_fonte": blocked,
+    }
+    save(ROOT / "cobertura-textos.json", (json.dumps(coverage, indent=2) + "\n").encode())
     print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
     if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)
     if not ok:
