@@ -49,6 +49,14 @@ def collect(row):
     return dict(consulta=TODAY, fonte=url, sha256=hashlib.sha256(raw).hexdigest(),
                 integridade_informada=doc.get("integro"), visao=view)
 
+def intercalar_reconsultas(fila, reconsultas, limite):
+    """Reserva até 5% do lote para pendências elegíveis, sem repetir itens."""
+    if limite <= 0:
+        return []
+    reserva = reconsultas[:max(1, limite // 20)]
+    usados = set(reserva)
+    return (reserva + [key for key in fila if key not in usados])[:limite]
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limite", default=150, type=int)
@@ -77,7 +85,9 @@ def main():
         except (ValueError, OSError) as err:
             return None, err
 
-    keys = sorted((key for key in rows if state.get(key, {}).get("tentativa") != TODAY), key=priority)[:args.limite]
+    eligible = sorted((key for key in rows if state.get(key, {}).get("tentativa") != TODAY), key=priority)
+    retries = [key for key in eligible if state.get(key, {}).get("erro")]
+    keys = intercalar_reconsultas(eligible, retries, args.limite)
     if not keys:
         print("Fila do dia concluída.")
         return
