@@ -7,7 +7,7 @@ import json
 import time
 import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -82,9 +82,21 @@ def main():
         print("Fila do dia concluída.")
         return
     with ThreadPoolExecutor(max_workers=4) as pool:
-        for offset in range(0, len(keys), 4):
-            group = keys[offset:offset + 4]
-            for key, (record, err) in zip(group, pool.map(attempt, group)):
+        queue = iter(keys)
+        pending = {}
+        def submit_next():
+            key = next(queue, None)
+            if key is not None:
+                pending[pool.submit(attempt, key)] = key
+                time.sleep(0.10)
+
+        for _ in range(4):
+            submit_next()
+        while pending:
+            finished, _ = wait(pending, return_when=FIRST_COMPLETED)
+            for task in finished:
+                key = pending.pop(task)
+                record, err = task.result()
                 meta = state.setdefault(key, {})
                 meta["tentativa"] = TODAY
                 if err is None:
@@ -95,9 +107,9 @@ def main():
                     meta["erro"] = str(err)
                     if getattr(err, "code", None) in (403, 429, 503):
                         blocked = str(err)
-            if blocked:
-                break
-            time.sleep(0.25)
+            if not blocked:
+                for _ in finished:
+                    submit_next()
     save(state_path, (json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode())
     active = [state.get(key, {}) for key in rows]
     with_hash = sum(bool(item.get("sha256")) for item in active)
