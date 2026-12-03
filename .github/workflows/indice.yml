@@ -37,7 +37,7 @@ jobs:
           fi
       - name: Arquivar textos oficiais por prioridade
         env:
-          LOTE: ${{ github.event_name == 'push' && '18' || '300' }}
+          LOTE: ${{ hashFiles('coleta-textos.json') != '' && '300' || '18' }}
         run: python3 atualizar_textos.py --limite "$LOTE"
       - name: Publicar textos e relatório da coleta
         if: ${{ !cancelled() && hashFiles('coleta-textos.json') != '' }}
