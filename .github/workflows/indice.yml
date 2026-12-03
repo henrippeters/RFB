@@ -7,7 +7,7 @@ on:
       - atualizar_textos.py
       - .github/workflows/indice.yml
   schedule:
-    - cron: '21 2,6,10,14,18,22 * * *'
+    - cron: '21 */2 * * *'
 permissions:
   contents: write
 concurrency:
