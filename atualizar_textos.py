@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import json
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -27,7 +28,7 @@ def collect(row):
     doc = json.loads(raw)
     if doc.get("idAto") != ident or not doc.get("internet") or not doc.get("publicado"):
         raise ValueError("Identidade ou disponibilidade publica divergente")
-    if not doc.get("outrosSegmentos"):
+    if not any(str(segment.get("textoIntegra") or "").strip() for segment in doc.get("outrosSegmentos", []) if not segment.get("omitir")):
         raise ValueError("Sem segmentos de texto na resposta")
     folder = ROOT / "textos" / str(int(row["anoAto"]))
     save(folder / f"{ident}.json.gz", gzip.compress(raw, mtime=0))
@@ -68,6 +69,7 @@ def main():
         code = row["tipoAto"]["siglaTipoAto"]
         return (meta.get("tentativa", ""), key not in ("57670","81268"), not topic, code not in ("IN","Ato Conj.","Res."), -int(row["anoAto"] or 0), -int(key))
     ok = 0
+    blocked = None
     for key in sorted(rows, key=priority)[:args.limite]:
         meta = state.setdefault(key, {})
         try:
@@ -76,10 +78,15 @@ def main():
             ok += 1
         except (ValueError, OSError) as err:
             meta["erro"] = str(err)
+            if isinstance(err, urllib.error.HTTPError) and err.code in (403, 429, 503):
+                meta["tentativa"] = TODAY
+                blocked = str(err)
+                break
         meta["tentativa"] = TODAY
         time.sleep(0.25)
     save(state_path, (json.dumps(state, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode())
     print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
+    if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)
     if not ok:
         raise SystemExit("Nenhum texto obtido. Conferir o relatorio de falhas.")
 if __name__ == "__main__":

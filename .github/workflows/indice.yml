@@ -39,17 +39,21 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-      - name: Arquivar textos oficiais por prioridade
+      - name: Coletar e publicar dois lotes sequenciais
+        shell: bash
         env:
           LOTE: ${{ hashFiles('coleta-textos.json') != '' && '300' || '18' }}
-        run: python3 atualizar_textos.py --limite "$LOTE"
-      - name: Publicar textos e relatório da coleta
-        if: ${{ !cancelled() && hashFiles('coleta-textos.json') != '' }}
         run: |
-          git add coleta-textos.json
-          if test -d textos; then git add textos; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Arquivar respostas oficiais e registrar cobertura dos textos"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          set -euo pipefail
+          for lote in 1 2; do
+            status=0
+            python3 atualizar_textos.py --limite "$LOTE" || status=$?
+            git add coleta-textos.json
+            if test -d textos; then git add textos; fi
+            if ! git diff --cached --quiet; then
+              git commit -m "Registrar coleta SIJUT e pendências do lote $lote"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+            if [[ "$status" != 0 ]]; then exit "$status"; fi
+          done
