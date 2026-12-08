@@ -46,8 +46,10 @@ jobs:
         run: |
           set -euo pipefail
           lotes=2
-          if (( $(date -u +%s) < $(date -u -d '2026-12-04 19:00 UTC' +%s) )); then lotes=36; fi
+          if jq -e '.sem_resposta_arquivada > .ultima_tentativa_com_erro' cobertura-textos.json >/dev/null; then lotes=36; fi
+          inicio=$SECONDS
           for lote in $(seq 1 "$lotes"); do
+            if (( SECONDS - inicio >= 3600 )); then break; fi
             status=0
             python3 atualizar_textos.py --limite "$LOTE" || status=$?
             git add coleta-textos.json
