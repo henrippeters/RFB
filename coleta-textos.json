@@ -204572,8 +204572,8 @@
     "visao": "vigente"
   },
   "129133": {
-    "erro": "HTTP Error 406: ",
-    "tentativa": "2026-12-04"
+    "erro": "HTTP Error 406: Not Acceptable",
+    "tentativa": "2026-12-09"
   },
   "129136": {
     "consulta": "2026-12-03",
@@ -238640,8 +238640,8 @@
     "visao": "original"
   },
   "133609": {
-    "erro": "HTTP Error 406: ",
-    "tentativa": "2026-12-04"
+    "erro": "HTTP Error 406: Not Acceptable",
+    "tentativa": "2026-12-09"
   },
   "13361": {
     "consulta": "2026-12-03",
@@ -412957,7 +412957,7 @@
   },
   "53199": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "53204": {
     "erro": "Sem segmentos de texto na resposta",
@@ -414085,7 +414085,7 @@
   },
   "57667": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "57670": {
     "consulta": "2026-12-02",
@@ -414729,7 +414729,7 @@
   },
   "59384": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "59385": {
     "erro": "Sem segmentos de texto na resposta",
@@ -414845,7 +414845,7 @@
   },
   "59595": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "59597": {
     "consulta": "2026-12-03",
@@ -415329,7 +415329,7 @@
   },
   "60733": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "60737": {
     "consulta": "2026-12-03",
@@ -416013,7 +416013,7 @@
   },
   "63051": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "63054": {
     "erro": "Sem segmentos de texto na resposta",
@@ -416269,7 +416269,7 @@
   },
   "63793": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "63852": {
     "erro": "Sem segmentos de texto na resposta",
@@ -416681,7 +416681,7 @@
   },
   "65310": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "65441": {
     "erro": "Sem segmentos de texto na resposta",
@@ -416777,7 +416777,7 @@
   },
   "65710": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "65723": {
     "erro": "Sem segmentos de texto na resposta",
@@ -416793,7 +416793,7 @@
   },
   "65744": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "65746": {
     "consulta": "2026-12-03",
@@ -417197,7 +417197,7 @@
   },
   "67206": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "67211": {
     "consulta": "2026-12-03",
@@ -417289,7 +417289,7 @@
   },
   "67714": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "67717": {
     "erro": "Sem segmentos de texto na resposta",
@@ -417365,7 +417365,7 @@
   },
   "67988": {
     "erro": "Sem segmentos de texto na resposta",
-    "tentativa": "2026-12-04"
+    "tentativa": "2026-12-09"
   },
   "68108": {
     "erro": "Sem segmentos de texto na resposta",
@@ -427403,6 +427403,166 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96496": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96496/visao/original",
+    "integridade_informada": false,
+    "sha256": "a672f9d3cdabb871843fe54f77adef7b21737372ee5c345893142c38fa354821",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96497": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96497/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "abe19fd3a7f25ff61ede2ea5f2e88d54015494d1598e87edaf213fbaaedb2c85",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96498": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96498/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "2cc380270abe17d3cf00456e3e1127707ba66aa539daedf98b9f16da1e0f59fc",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96499": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96499/visao/vigente",
+    "integridade_informada": false,
+    "sha256": "93f8bcb052699792d438e9bee70b3413edf7acb6f4d727c5eeedeb212a39e083",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96500": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96500/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "6235630f93322548fe22d30cf8228ffd55fe8f2098266767d6e51b546434b851",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96501": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96501/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bda363502047763cca52df650b0c77eeb4db4fdd7bda5f26c1213feda2f850ab",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96502": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96502/visao/vigente",
+    "integridade_informada": false,
+    "sha256": "169d40297948934ee98e0d055722eaeb8dd442f1f18597c5beb1fc4f22db9081",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96503": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96503/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fda28a06b43b7d30de3a7ab01c57ff219554036a47c53095142da4015ea3bd9e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96504": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96504/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "6b59ba8effba279a0b42d27f280ee874647f0787a8f3d3174e7fb87f0e1acd2b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96505": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96505/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "017f3f2b3dfa29a8b350db5a998ff3810f632594ba870482ef457fe5bff1ba08",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96506": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96506/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "784f55c8cf0ab284b50f58f6f883b069bc614a462f8677628f71ff5068b8657f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96507": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96507/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "601beef0cf0296d3ae65f5c2ca4ecd0351c10ac8a93d8703375250d09d64b484",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96508": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96508/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b58b1a0cb1245084861ef059c2cc667f78a6f10f326a2d0d58c84927d3211d17",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96509": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96509/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "130098cf1da49a70eced943f26c11e0a1616104d52571db6162db6e5867dec77",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96510": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96510/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "6ad00ac3c707533d9798c4b6a0c6017b6b2c94075a28951ce4c972044755da4f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96511": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96511/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "84f52fabd96b563996c4fea3055594f7914b5ef6d066a92b443dfb6ea816083c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96512": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96512/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "1b8e08b66950af361b3ff9bbb871bfe336f734dfb3e2a2234e783c861e4e0413",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96518": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96518/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4c3a55d11767456bc61399fc3b1734bf4903994248de0ec08c2544663ad34fcf",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96519": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96519/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "495374e34c36446ed4d58a54342496876e469df2d61093a0bb5b781bfc81833c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96520": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96520/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c63ffe43f318e750e10a116fe83fa03a60dbc146b08b1876f2c3b9aa7bea7a11",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96521": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96521/visao/vigente",
@@ -427419,12 +427579,196 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96523": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96523/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5a45adec01b6e1510449564f5c50268ae7cb103aca8471e1bae5292030eaaf1c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96524": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96524/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ca551e8864958e9d237247bd513a672a3b976ded407cfe14fc31d131ddeba0bf",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96525": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96525/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b151297f021701ce0e82f5b04118a63d6e0ebf433fa79f9ababc14bc6aaf34dd",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96526": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96526/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "733fd6c2f101420fda075b9aba4bae91e782b002a8de128c7f77c8d109b13b7f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96527": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96527/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "805980f7a664cd14814c9afb8b8c9db090b2d9aca707228a3d6e9e5f6fcf91f9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96528": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96528/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7189bb5c363b24686be219ae16caefbf25c06c4ee3882df5a961e90ef9d5018a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96529": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96529/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bcfdb72915f1cea6b46d77bd5c248db488f6daeaa89afc5dc756f4c68d73b1a1",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96530": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96530/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "35f4c5ae5d2072b4fbd8582e6979f4de27fbae06c1567f112a98d452fbedbdd6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96531": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96531/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a94dca696e4d256063a47aa3291708332c04dfd63882c65f6476c555af71e6bc",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96532": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96532/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a6bdf984e39bee0804136cc4b99e4092842b3992bf6f25569dc2a72174b42130",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96533": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96533/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "485be19cb87165ab81179370dea52b678831b0be93e98cd3583541074c55bd6f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96534": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96534/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "f8257dfc624a2e9142d84bcf56a34a347f116a7f5bb160e95eb2adf5cf467627",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96535": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96535/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "eef24125ea2befc48f9760b4c98f1965a4ac70a4c311a3a2fd047be05a551d03",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96536": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96536/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8236ef69df8c5981c81c69df07096beea3ee5fbaf2a30ff87e2cfd1bd2a544f2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96537": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96537/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e4208acd0b86c80c24fb68c62aaf4e197a5e2201bf4657a8573d2615ce61d986",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96538": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96538/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "f4a71ba7f27061db8b3aec7b12a3b8d7354f3db44af13df5dd99ab44500fd855",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96539": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96539/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d2227cad76a403b73f29668ea1fc5ca40dba48d06b8d1b9188e0bf61b351e3bb",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96540": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96540/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5247e52ba59abeb89c2528119d25feb381059a160b102d9b3d4891eb9f304f9d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96541": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96541/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8675a96f41282ba3b4ea9f09a3c5856da397bd736ac428a3d354857d7ea04454",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96542": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96542/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "aafe88569762d8490c0cf6e138482998a0ee36758aba4fefe875316d1d9e10b2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96543": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96543/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "01d0082ec67f5bf610e9929ff90e7925d0aea25cf448800c420d1b1f957fc821",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96544": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96544/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a10367e1051a1abc36ff64fa8a5e79492c8a6748e88cc1510f1e90f85ed4b7a2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96545": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96545/visao/vigente",
     "integridade_informada": true,
     "sha256": "f063ea65e28824cf5338cb957c0002bed4ed492612983aea4a2ef334bc72b541",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96546": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96546/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9bfbc9c3f92ed8a8115149694b7e977910e28ac7350b3f5ac4a3fc604132404d",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96547": {
@@ -427435,12 +427779,92 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96548": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96548/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8eea689f1a416f21d83b97b3de519dde322683b7763c4678948c8dcf7fe623ad",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96549": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96549/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "58a20f37b91fdfc62ec2f06e744c684ce01f095e0a7703ca62bbd81e2b69947d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96550": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96550/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "613d6eda8ddc57fd904dca5c846a7d3f37dbc86aa61da0f0e410d1e2ff28c57b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96551": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96551/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5ce780a660e9f02219ae68a7635149e936a69418f2c2a630dcdf8910f5960849",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96552": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96552/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9b0fafe093ca7d63001571daa7a406ca56656d92b365e419ce9bdd8ee8bbbdad",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96553": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96553/visao/vigente",
     "integridade_informada": true,
     "sha256": "73b5825bce679cc21f39a151ef8fae58c2c834701e3ced822416b9ee7b51b492",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96554": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96554/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "85d870cd73ecd335ce1204315896586787d1a962f347655fc22ebed18da90de0",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96555": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96555/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "17c666800649df652cb71980a3759d9e160a0a2a3f64e522f7291b504190dc4f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96556": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96556/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "74efdc2e6aa5fc042986bc872730f6836900a7db49c1cdc3d590f8fb21661fd6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96557": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96557/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7b5bd4d82eaf5451d7707465779ff3c192fe9638a3a8dfa63ca7f68dfe9f7d0c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96558": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96558/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4d1c830cb8d47a5c7eb62d7f651fc546866775c7b3ebc41f20b92cb85b9bd076",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96559": {
@@ -427475,6 +427899,14 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96563": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96563/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "40d8f5dbae1cf1823f9a10b9ece6c4b9b924da5a0cfd4908292a758fc69ef957",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96573": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96573/visao/original",
@@ -427491,6 +427923,38 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96575": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96575/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a16a0428763820803df7cc1a3e6e58f1ee128bb7a1e70585e0963cc408f63b95",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96576": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96576/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8b0138a2a85dfe214552730abc6112aaad36768fdf6f3b37d0ca3b8cf704d646",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96577": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96577/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "91a58375ac8f34fec6c49e6aa6c16219457d37bb36eff4a3e58101f4c9eef5f4",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96578": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96578/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b49703380627f9bbdaefb57d62780845e5039c1090995392c68811855db289d8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96579": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96579/visao/vigente",
@@ -427505,6 +427969,22 @@
     "integridade_informada": true,
     "sha256": "6cbd1c393a657258e7649cd91933aed1af828261fce7454e325dc60d2b9c3acf",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96581": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96581/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "525c568725e96d648b77fa958d4944f5ca50d5ac9d9726691e981a65d2c4da38",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96582": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96582/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "baa18de82cfb7bd797b9574820e4c2fda6b5be5926ecb03b7a72c7d478976fcf",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96583": {
@@ -427547,6 +428027,262 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96588": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96588/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "f52f5bc47138b9afc1efdbfa5ee9078a3a52a8bb6a40454c305689beeb8eb2ff",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96589": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96589/visao/original",
+    "integridade_informada": false,
+    "sha256": "ecf65870fdce225e5944624ccb1957d78a472f9789b211ef8b3d873983a33cd3",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96590": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96590/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d0fa055913e988b60497b98c3496a344b19184f809ee9157bbf6361ee6dc7256",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96591": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96591/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4b117c24b5ad93f3419b565ec4d0fee3488c3dbbd3462f804e73d963f32d102a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96592": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96592/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "3cdade5acdc7a62ecf22e547785b048cbd3cf3dbf695a4d6a6350a96d5772902",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96593": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96593/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9451fe5a32634be9e053976e8eac3b5606b68f6081d0775a9b7b502700719d3b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96594": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96594/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "04446e97a03438798ae0f68687be75a426119e3b798824ea3dea0e43b9720e0b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96595": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96595/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e5a0f8ccb550ff583b18b8cd984347ebd3b3c22062cac8b5e7b60ece991e0cff",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96596": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96596/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4b74e350413805b3449ce7f996b7b01d3922813d66c90cefcef55e4cff18c18e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96597": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96597/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "40231f193d75b388cdca759eeaebc41eeb775ebba1456202fc23cc9f7462053c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96598": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96598/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b72c42519e2bfab87b66928eb9176d4a68e12e816492b62665d686552309db61",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96599": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96599/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fce4a3fb78a512cfc70616581da8c1db91f462955975481a1ece44f67fc626e8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96600": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96600/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8ebae08e6159285085b7d81a58ab37fc72337e907c833279ec37d9b86a128a3a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96601": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96601/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "79ccf66013cfebce8cc682fcf163f06e3dd500dd9e43575bbd3a46d9b72f4fb0",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96602": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96602/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fc0e3f0c3368c44944f7fc218ed2cdd83609711d6d8d4bd884da0dce19dce492",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96603": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96603/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "097a7fa74aae312c4599dbe3ab3afac11f36039ede011713144414b5d0f98e72",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96604": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96604/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "97644df6b2ba14a86c5f35c2daecd34d96bfeab96239839ea8b02a238cf78a32",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96605": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96605/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "27aacf921aa32722b22673d6296a5b4b9de05b9436463dc4e48b6d4b5dc219b6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96606": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96606/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "adf316e1b283783e5a3290435b750b6b84b8bdced4dd26f892fc13ba679d1dc9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96607": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96607/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "89fcdcfba1cbb031d9c4e1c9ee8475590f14604f93c1a5ec1a9cb2e36e0ca502",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96608": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96608/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ef984dc193429ade7f8b7131eabf033f47b368aa21bf8eb76d5a18c596128e52",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96609": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96609/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bfcce1894d24d443a676530b4fea5503f192ff22e5bf2fc771e985aa40944ec4",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96610": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96610/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "44c39da473ef201c198bee22593af7a9e881fb2c3b782a8f623823b3a6816280",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96611": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96611/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fd00a74919cd7b5b9b262580aa1d635b012248bf39bea4187ae835b935c278dd",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96612": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96612/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "235af79c3039f4e4e365a00b9936bf25bc196bc3e320bf7b397018739acdbd1a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96613": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96613/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "2215d1ca9628ca72b2dd27141af1620d3e7086e37632ca9cc51821e224e0d8d5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96614": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96614/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "cebc0e76824e532aca5d01da40829ae504c478955eb5f3440e87ecc9be63f1f1",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96615": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96615/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "02af1b34271eeeb6e032e1e0e11825ef01998fb2dbfebfac9f937d382ef9c693",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96616": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96616/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "166678026c74162a61abf200f8e7ded624bdaa37995813b89bb83700013ca0d1",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96617": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96617/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "cf72c0ade635c2d71fc1693be046f23e6990fbec9b2752e3bac7253531c12d19",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96618": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96618/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "165a6c7584877bee893f56481579a70cbecf2d6948057e40a02a505fe0db3c47",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96619": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96619/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "697562cbaf758601ca094d72e8854bdc6c079ca452e5034baabc4fab4a27f9fc",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96620": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96620/visao/vigente",
@@ -427563,6 +428299,14 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96622": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96622/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "615a5fc693d83a459e603c1f810f86e2634d47c84478e56dff177a834dd4b38e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96623": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96623/visao/vigente",
@@ -427577,6 +428321,14 @@
     "integridade_informada": true,
     "sha256": "a2a5e522d8c1a516df29d89aec67e9fd9b52da8ec3cd64718e162e5523cb2a12",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96625": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96625/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e8c4b19ad8658849074d68c2ec37f8bd6df59d3994ef90959da8048d97e7a9da",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96626": {
@@ -427603,6 +428355,30 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96629": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96629/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c8ee878fd57c6343e1d2d239f843e25f4af8afae3aee319635ddb7b928c252c5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96630": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96630/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "6a4725840156f766609eec3e9e9441c89dadb1535a83a46bf271b036c5e47de6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96631": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96631/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "1d0fb9b4c45e9b9b39f7feef6a62dac21bdec1622d9bd4abd7984c980758e227",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96632": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96632/visao/vigente",
@@ -427625,6 +428401,22 @@
     "integridade_informada": true,
     "sha256": "bb6fe91453517b3436fedb72c8e19b84cb35c9f66dd66f0930f3f256b6e9a3a8",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96635": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96635/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b47d8880d716f78cacc251eaec580d777317dded2a48698312643e06a2a2ebe0",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96636": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96636/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "0dadae2ce3b73a00fd4fef1e481a70f2bb6cbf0f04f684a5d15407095a29ed04",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96637": {
@@ -427675,6 +428467,234 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96659": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96659/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "adb5853b2b6ebc24e4eb9290b52e3b86fa39220909c04cd7c03134682d8b51f6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96660": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96660/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8374e61aee059389cb9f02e4fa5cb59d915c38ad2803e23cd18eb833e337c1f3",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96661": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96661/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b8a64e0bcaeb27c72d00f9968bed902ec4c9d3958ba9a96aeb92baf88f24883e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96666": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96666/visao/original",
+    "integridade_informada": false,
+    "sha256": "49e205a6f37d976fcc99a6c1bfc2bea7998f96ba861d4a489987a5928219f7ac",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96667": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96668": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96669": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96670": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96671": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96672": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96673": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96674": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96675": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96676": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96677": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96678": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96679": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96680": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96681": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96682": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96683": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96684": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96685": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96686": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96687": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96688": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96689": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96690": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96691": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96692": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96693": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96694": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96695": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96696": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96697": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96698": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96699": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96700": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96701": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96702": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96703": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96704": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96705": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96706": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96707": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96708": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96709": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96710": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96711": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96712": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96712/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b2f05cf284706d14059c59ba16c641c8a68e89d87b5f991b740a73f2f87e54f1",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96713": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96713/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "1a3272bcae9ea5e0c2d8e7ac25f3f72a8da823ccbeff3b76deb18f6991943e27",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96714": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96714/visao/vigente",
@@ -427689,6 +428709,562 @@
     "integridade_informada": true,
     "sha256": "8cf6e9f69acf472205122a5232d1d276f7da87f09e7abb340e6922303866c0ee",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96716": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96716/visao/vigente",
+    "integridade_informada": false,
+    "sha256": "00d346a4a165c96774cca551dd741a99813920c8557ad75e86e43ed435fd2d4c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96717": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96717/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5b4d08f53ed9ee26b2238ed7ed2d4ad2218a9b37e27f1a131f31742e9d03dd9a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96718": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96718/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c350a2900e01dd02de97a1d14ba59003e7db792ac5847a125b3a72e15997454c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96719": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96719/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "2b60dc85c9e5da2df19b6fcd72bf53d1217e55efe56501116f4d292036d40c0e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96720": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96720/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b42b29d6060144072916ddffa34876882c0b1cb5784b5b5f7578846fb5dec692",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96721": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96721/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e2c4a01b7af14c75d692505f4467fbfc9da83672c74eb4c07307e31c8465ca4f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96722": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96722/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "caffc4050904197683456034acd257233213df81d38ba389cbda56b0fbb7e225",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96723": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96723/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ba4dfa63894023b1ca0b191653c16bf596887651ee578a4df7f6ac477e5f0bdd",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96724": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96724/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fe849dc42698c0e178e71777a60554abd0f8ae1d73b418f987e1b877822ecbdc",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96725": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96725/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c3346f8f284a001e90280148ac30110254aabc4110c1d6d75d89239ca5844761",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96726": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96726/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d45a80185d9818fb093a4299705c9b4b71dbd80fa5b36057c9eb3e7b3d36ba89",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96727": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96727/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a2a2c9d6820df5d26428b78ef8cf0ba09fa1b0a215a5d1cad3d49a11e437a36f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96728": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96728/visao/vigente",
+    "integridade_informada": false,
+    "sha256": "83c9cec7561bbca121c74d5ac4fed037a1cb2cfbc08fb7356ba64923a2ce6c05",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96729": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96729/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "72ffe0cfe26aea10eb54a1e4208e2990a6366562886b637f2859f0597af5b085",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96735": {
+    "erro": "Sem segmentos de texto na resposta",
+    "tentativa": "2026-12-09"
+  },
+  "96736": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96736/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e5f67c4b452ff68b65315bd8a74037202acbdba5d0af2383b20f6f4b0b3b607f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96737": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96737/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9547a61a08bc6bb7550660d6d3727788a55d30d75a471f30832a7d3b5295406b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96738": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96738/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4d2336f2a9c0389863de40bd80e4c7795ee9926de1b1ce79e41a777070b8b82f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96739": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96739/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b753df7c9b2f8dd0dd57253ebdffe8574e6672cd7c109505bc0dae1bb037a039",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96740": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96740/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "6b5e8629ac74cc568a6f10135e68f2d9dc3b54fbde83a6fc25a324cfc2472980",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96741": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96741/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ee3a6ceef711478f469bdd18c6174f50aeddc4d72b8a57ae52c32cf59f2e54be",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96742": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96742/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e5b9d4672996983b35c1cc6f53f14f5db747e751bbb4c06930e1dabff81ab911",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96743": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96743/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "80108ac3524f83e63e6a6146b5fc566abbe210e717d45316fbc6b67560bdf02c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96744": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96744/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "47b8988aaed1e068607e53fe907654ce6ff550dbcb529f1d745c936df6fcf35e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96745": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96745/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "23d544f6280e800e60c883b70e214db3e14eb578531cdfdf8428f4d1bac16166",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96746": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96746/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "212d5aad08b37ddc5b4397f52e3e6775075bd2771cfb0905ad573239055b73c5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96747": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96747/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9209c63a0bb42ab93bd33c08481638d7e34da6e589d4e15d053669b1a6bd4b27",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96748": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96748/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fec9c2fee40616235d3e5dccd96fe2946a8496da87216e7c5d1663db9d9b2f14",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96749": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96749/visao/original",
+    "integridade_informada": false,
+    "sha256": "a5601e1663dc2e17ada8af466572b461953fa6728a6638858ad6167f35d43144",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96750": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96750/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ce9b41ba57db238bc1ff902c047dfe6c5abaeb7398585b4098af3bf9391576b6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96751": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96751/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bdf0fb94b7e855593ca108e81429892caa4bb09c70681488eb4dceb677277c48",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96752": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96752/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "73d188c1926e367f8347b5e3fb8bcae5e2582a1624a6079bdd3722979918449c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96753": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96753/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7c64f53991f34cd39c87322f0e04060ed7686c2cd0e27ad0ece2d6c8b0a2323f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96756": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96756/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7963a6fc2ffe57c5c4404f7f38fde730a6e43d1769297b250ea0b892e4c8c556",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96757": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96757/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a76ad5913da434accc7cc926526ad0d93a11104db134ff3c232133750e479bdd",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96758": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96758/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "94adba30cbb0511b576eabcb4a2254896b7936ca4ceae285011011849e5a3acf",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96759": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96759/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "658734d9be22d693bd80bd161541b372969d4151d5084749692d4fdab5d0713b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96760": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96760/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "21b4dc87c776282b8a2362b156a8cd45e6437fe2e652cb2743c8e6a3866d58f9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96761": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96761/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "844c5762ef15fa9ff4e7a3cbf985348c58c71581a9f35eeb417139a0b3206a57",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96762": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96762/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4218e1438547bb75dc2cbc9d6deb76a32999cda82dc3a786369de35d8856ee5a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96763": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96763/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "cb376e8957f4b0ec527023f3499bcc9862337e79736cf4dc797459db082d1f1d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96764": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96764/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "073af543655b3b6c515304fefd809b4d524123adba99979278f461e33c1164b7",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96765": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96765/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c3307d69c0dc1e814dd264ea26f9e299348ac44cc5d3835ededec12e016fe910",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96766": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96766/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "1a9ef2d0e9bc534d78a05daf015b63234e012321aa0336eb3a508d4567729d01",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96767": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96767/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "54f664613dde2cf2832d0aa52ee52cd3d297a587ee560c28241b81579a0963ee",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96768": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96768/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c43e0dec032f17d39db0fd6f14ca67ddb9c120b5b38903ca11d8198456755b1c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96769": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96769/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "79f44e87fe1b8a579412aaa517178b863f354468d102bec3790daef8894f1dca",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96770": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96770/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "59c382cf02a4e6b647911730396f488741873d8412a6190946d2e3eeaceb5ae0",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96771": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96771/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "024b9f36ea21961b28c4f8a923054d2bc5b7019a92c10aaa718b9d28b06be9e2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96772": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96772/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "922791a6817adb82dfdda37b926ca6cb1aced3f98d0522f4904ade68e8c6411f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96773": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96773/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "0e9cccbfbf033e30497d26996781ce8c8c3446201676320917259512ff1d4faf",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96774": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96774/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "471906e6ae25af359aecba8f4775de8bcd6031133b0c8e8fefa7d015a903085c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96775": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96775/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d095be8557a7a33fe0054588c5b1a81efe6ee1934181c8aae782482dbd5415c2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96776": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96776/visao/original",
+    "integridade_informada": false,
+    "sha256": "00ae16304c90e4ad86e0d7780a17208fcec105d7be5a5b358de8654beb39b198",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96777": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96777/visao/original",
+    "integridade_informada": false,
+    "sha256": "ccd9b811ac406fb578c3803572f003a140957fed8050c4ea2783bcfbb6f02603",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96778": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96778/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ed20081b5774720f13e7c62d721b5594ad8c0f98f690266a25ce78c3fec34b4e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96779": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96779/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fadb65cc28f3b9c7a34171162d279c729283dfc483e64891824d24c228e26740",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96780": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96780/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ee2b595a6855194e2ac74f19c4a80aa5d9e130e12f38da8ce9dac27849bfd2f5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96781": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96781/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8e98ec778aff5edd10fc296e2b997ead1fc31a88d0c66652ad65d3ca128cff19",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96782": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96782/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "198e7804957970195083afc37fb885abc9617b319a53aa61cd28988f888c482d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96783": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96783/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a520ceab13f327f62832a29a0a9df3d457f643d915967619be9e220df16e72e5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96784": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96784/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5e11d3e87d85668bb0cae6266d069fa23ff7f0a9acc71280ed7fee800b3cf2d0",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96785": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96785/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c47e2efea05cf7fd31f0d092eb2393f421094272b0465e4454e1ea1fdb5c8717",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96786": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96786/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "15e4bb68d0f8833dcd0c65a438b9b0d0d1ad05541ebadc35b9c1a4b4cc175b4b",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96787": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96787/visao/vigente",
+    "integridade_informada": false,
+    "sha256": "2cf96e433a77c265a150f966cfa21c8541266404139150a83d5264a3130e56ed",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96788": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96788/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bf6e65f17066dc07dd9fc07bd8dda3545f9b215ac5c4fe2d559cc80d29e33643",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96789": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96789/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d6ad4084d93140514106038bcc96b3ee065b13d81c4c5357fadf02ed295297ab",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96790": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96790/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "260c2d1430b19181c86a3194f8c95e9f20a94b636d6878ffb141de2735ad2c28",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96796": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96796/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e2c07bbe7699d7f68c44495692e412ef15099da795f4129989cc3fb5482144b8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96797": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96797/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4bdef8356a0da90d7ca9fdaddae62fc9d707cacbd112c6ba73b833e4d7056546",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96798": {
@@ -427723,12 +429299,532 @@
     "tentativa": "2026-12-03",
     "visao": "vigente"
   },
+  "96802": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96802/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d68e0d2dfba5793b102a9994a6bf4703c8b77b967b6d0aaebf1cf81c6c2449fa",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96803": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96803/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "3269373550e7b8b265f699c192b50591a76d21bf25529e0039828166ea71606a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96804": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96804/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "276b9dca287b47607aeb62b78c708882d3262fa865f51d029fa3b03c84368c95",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96805": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96805/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "746a678455ccaead27ef63f2ab39be0a57f61c1ba1e72272628c7a70c84a1a61",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96806": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96806/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "42f8ca2c1b54c8204ece5c125ed2d5cc3038dd5706a082b4e45c33c113c9b7d2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96807": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96807/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "0a582257c3711c3c16f966f123080e8dd0d1a39469bd872667c4e6e3f6fee189",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96808": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96808/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e6c966997dc68eadf13f0d373a2d016c38f1ba7823127387b8439305ef30d96e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96809": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96809/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8e9eeaa4a96b8f88f3740ad0cc485caec6b2d46cf249baaa38de00178703b102",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96810": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96810/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "f8ae408f7123f5e8dea3de6c623e5feedd8e4b256f2d604cd0a3f18c3541bdc9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96811": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96811/visao/original",
+    "integridade_informada": false,
+    "sha256": "b22528070672256aab5ac5c51a46adc7a6134631b0be3f93bec17666c6260685",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96812": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96812/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "64179069e0c2053f060f444b077e4ee025fd9b6d9fed8d23fa11fb862cde0068",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96813": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96813/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "48c6aa505582582beb53386665466018bf542778298724e8a6db58b8456cd5a2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96814": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96814/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b5f55c0f896cc281bac41f5f8f7b323059a623a96eb2a17efb4517ea5beaf9c9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96815": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96815/visao/original",
+    "integridade_informada": false,
+    "sha256": "1223767cd79e871899d9460ae5463eebf835fdb55c4d61568b58009049b6e14c",
+    "tentativa": "2026-12-09",
+    "visao": "original"
+  },
+  "96816": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96816/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d28c4e334c1d2cb81d21ead99da18bf2fd5fa9a33a3882b097a6e3fd62b21d65",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96817": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96817/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e0459294bc4a74f3731bbe7ff3ece8bb74e76368f79c3027d1237425c505f73a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96818": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96818/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "92f58dc0dbaa9802129d571059bf8849c3f52724cca211e1d7f0dddf7dfa3ac8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96819": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96819/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c55b21c0b4b12e970260fa5b9840bb4d2d6780a04fc699fa4222d1d814a8be6f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96820": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96820/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "341b6c619c8b4151c1411e650d768851ac02deca8a032108b50b3bfaf77da54d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96821": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96821/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7f94c88a9f6bb9f88d83e97b1bf88510ac95715ebe50200c8d70056f2c9d0461",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96822": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96822/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "74ab7165fb07c10001932574f5ab1a3e90535d70c380a6cdc89ce5b6537bb41c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96823": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96823/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "1618a5fce6271d35747c03cfa91cbca88343763ffb5a15f97b9370c03eef601d",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96824": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96824/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b40c890300f4b262261ca955ac4f0be89a40080543ca97520ea0bc3948249967",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96825": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96825/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "639fd1d2a60600a324a3b4969fe7eed2330670fe90f1038353e0eaaaabd5131a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96826": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96826/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c8b47950d452a473fcff0c88d639d147fd89d966edc7ebb2cc60367cb3000db2",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96827": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96827/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a3c608ffcd454c43750c313a256f71527688053cbe846f1affae445ae4c819b3",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96828": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96828/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "362f94d2293d579b5179fdd066e011dafdc91ca01d4c1d4fa40f0eec90bc0732",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96829": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96829/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8549e9c3364c100493f444209706355299b80dda08aab76476cae3fed4cc23ed",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96832": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96832/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "20d6b6df574298c8204bc029ec8d1a51527e7e4701ab2ea1ddc31025de4a06de",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96833": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96833/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "eacca386bea25859317b7bfe1715161a1f0039f55047cb660259e026bae8feef",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96834": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96834/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "51c99d3b66f9863f82cb09023c49dbaaf98e80f4b24141cef87889436f944246",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96835": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96835/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "b1d078647700089c8b155d9c9b56a15b4ac3103ecf9020c509f1202a057d291c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96836": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96836/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bbb6377906614c31654daa6dce3e8ce16fc4cdb4936e6a83ddb7372551cc4151",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
   "96837": {
     "consulta": "2026-12-03",
     "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96837/visao/vigente",
     "integridade_informada": true,
     "sha256": "2e512fc5376e89adc748a83a4756e1077cf8b194fb907acb2f4ef0e09bd14b13",
     "tentativa": "2026-12-03",
+    "visao": "vigente"
+  },
+  "96838": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96838/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "40b5b5d475be331b371ecb245a478ebbfb429213ee01b3999a66bd1314c66026",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96839": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96839/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "c88ac97d62c9aff9972eac24ade800d8e35e0c4bf31cbe69d6f570e1e6805fd7",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96840": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96840/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "927bc0c0686ac34309c7fa5218f1a02f5e742a81a37d08147654c389aab2e2cf",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96841": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96841/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "59f9026ceeda32bb0e8af656e622c88ffc38ee4bf45ff43c6b5a87d2d25db179",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96842": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96842/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9f112bf9cda3b0aaa9aa1d4280fba72f035d11ae6a7714e2bcc7b271bf54cceb",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96843": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96843/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "2321ce41416880dd91b13b083ca125d41c8097bf9d05534ecdc6a70a706c9afa",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96844": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96844/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a1ba9b510419285063a693b3b6291681c4f7fd7e8757c0abbb350075f1ef7159",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96845": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96845/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fab011b7dfbc298d64eae69537badf4ec91268b3369b72ee742577545427d3be",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96846": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96846/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "916830ebb7696adf7ff2d4a00e69d984fa7fde1cc1d2f6d40f68b4ff343b1dd5",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96847": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96847/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "36d9c00a055d2d2e22dab8f1ace38f0a8fba7f6bf5c0f843249058fdc5809026",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96848": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96848/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "84d51d914a634405a68835889718c57146fb9edf789291f2d2ebfa63241ea76a",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96849": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96849/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "adb2e99fe906cd0ebd306168ea49af0357f0e74b32032115d1ebcc2e46a22ad1",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96850": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96850/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "afdb9ab20f3bac63ea0dce8419450631db1407411c3b8ebf4e9ee134862aa300",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96851": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96851/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "bbfb7080f0f05df978ae1bbc019434046f9e7510b6be76ac4131189ea2795c0c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96852": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96852/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "ceeb000234023f0365957fa76eeba8a1433898fc1264b53805533b67d88fd6c8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96853": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96853/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "f8cfeb8947d633fd3d67361a0f6fb8733fdc21a0be399accf73c15ef61dd6b0f",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96854": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96854/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "a33d5175b6641bb50de5792749a7f30bad8703759c943b1b5424e793149f44ed",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96855": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96855/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "8f773cafb1fae64741b62343972acccb42f71d7798ec0d4b99243107d9ecf156",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96856": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96856/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "733531d7e3b4a9382c0597d941b4f7909b54970c6b7c48d00426252d29926bd4",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96857": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96857/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "d5b1ff81cf8934b60be9b3bbe9f62ddd9f7000b02e65f49688f5dd94c26284e7",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96858": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96858/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "84935c7946fcefc0522234a2affec9a7a0f2903d1ef5b177ef771a52e29e23c9",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96859": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96859/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5e3de2f74096139bb7a012a8f618debd66d018d9a187410c7b63c2e606a4945c",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96860": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96860/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "3670a2907d091ce5a8f196a6a1da5b94d0cf9c0bb3e4d2ccc22a3be9fe57d665",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96861": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96861/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e650af88e75b84249d24885e622b051e08e16f7853a200e55f6624d2a54a01b6",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96862": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96862/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "777807e699f5e9852c7d1ea29e8fb8977598ce4c66df7ed56a97f65122995c56",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96863": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96863/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "e8983b0ba61b203768b246513b36cbf1dea0d92bd1d9372f5265cb6af4486233",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96864": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96864/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "9640b8144ac053d712d6eed3286444be5b42fe765ab8dafdc433c41e2bc813a8",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96865": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96865/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "7cb5289b3c6c38a1902405ddec06f68a87ee016328f3fb4cf9956e6ca5bec575",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96866": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96866/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "4ed535e48335e34f34522d3624839b13e2b2b15dd60aa5119bc320f77f1c12ba",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96867": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96867/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "5ac0fccb017832fb57843c74d0ca7d22ad632299a0c7683907c2bd652e4f102e",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96868": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96868/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "593d693f2333ace96ff51db162a78abdbb7ada135f7c1d8c0d42779e9510a2bc",
+    "tentativa": "2026-12-09",
+    "visao": "vigente"
+  },
+  "96870": {
+    "consulta": "2026-12-09",
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/96870/visao/vigente",
+    "integridade_informada": true,
+    "sha256": "fb114d9ce494cb26f6da1f039f69af66f1f3d3a4518fa30f48671d07f0bf8329",
+    "tentativa": "2026-12-09",
     "visao": "vigente"
   },
   "96872": {
