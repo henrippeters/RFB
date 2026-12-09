@@ -16,7 +16,7 @@ concurrency:
 jobs:
   indexar:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 235
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -45,11 +45,11 @@ jobs:
           LOTE: ${{ hashFiles('coleta-textos.json') != '' && '300' || '18' }}
         run: |
           set -euo pipefail
-          lotes=2
-          if jq -e '.sem_resposta_arquivada > .ultima_tentativa_com_erro' cobertura-textos.json >/dev/null; then lotes=36; fi
           inicio=$SECONDS
-          for lote in $(seq 1 "$lotes"); do
-            if (( SECONDS - inicio >= 3600 )); then break; fi
+          lote=0
+          while (( SECONDS - inicio < 10800 )); do
+            lote=$((lote + 1))
+            if (( lote > 2 )) && ! jq -e '.sem_resposta_arquivada > .ultima_tentativa_com_erro' cobertura-textos.json >/dev/null; then break; fi
             status=0
             python3 atualizar_textos.py --limite "$LOTE" || status=$?
             git add coleta-textos.json
@@ -59,6 +59,8 @@ jobs:
               git commit -m "Registrar coleta SIJUT e pendências do lote $lote"
               git pull --rebase origin main
               git push origin HEAD:main
+            else
+              exit "$status"
             fi
             if [[ "$status" != 0 ]]; then exit "$status"; fi
             
