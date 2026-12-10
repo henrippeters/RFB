@@ -23,6 +23,8 @@ jobs:
       - run: |
           if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
           python3 arquivar_paginas_dou.py
+      - name: Validar arquivos e contar atos com PDF após incorporar o DOU
+        run: python3 conferir_acervo.py
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
