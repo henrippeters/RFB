@@ -1,0 +1,33 @@
+name: Arquivar páginas certificadas do DOU
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - arquivar_paginas_dou.py
+      - .github/workflows/paginas-dou.yml
+permissions:
+  contents: write
+jobs:
+  arquivar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /arquivar_paginas_dou.py
+            /auditoria/recuperacao-25-fichas-2026-12-10.json
+            /auditoria/dou/
+          sparse-checkout-cone-mode: false
+      - run: |
+          if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
+          python3 arquivar_paginas_dou.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria/dou
+          if ! git diff --cached --quiet; then
+            git commit -m "Preservar páginas da Imprensa Nacional, origem e hashes"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
