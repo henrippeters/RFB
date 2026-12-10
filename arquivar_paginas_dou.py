@@ -16,7 +16,7 @@ for ficha in json.loads(FICHAS.read_bytes())["fichas"]:
     data, pagina = re.search(r"(\d{2}/\d{2}/\d{4}).*página (\d+)", ficha["publicacao"]).groups()
     if int(data[-4:]) >= 2016:
         paginas.setdefault((data, int(pagina)), []).append(ficha["idAto"])
-for extra in [("31/10/2024", 130), ("25/11/2024", 65), ("25/11/2024", 66), ("08/09/2017", 686)]:
+for extra in [("02/05/2016", 33), ("31/10/2024", 130), ("25/11/2024", 65), ("25/11/2024", 66), ("08/09/2017", 686)]:
     paginas.setdefault(extra, [])
 DESTINO.mkdir(parents=True, exist_ok=True)
 registros = []

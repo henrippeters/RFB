@@ -64,7 +64,23 @@ def verificar():
                 pendentes.append(int(ident))
         except (OSError, ValueError, KeyError) as exc:
             erros.append([ident, str(exc)])
-    return dict(atos_indexados=len(index), redacoes_conferidas=len(textos),
+    fichas = json.loads((ROOT / "auditoria/dou/conferencia-25.json").read_bytes())["fichas"]
+    pdf_dou, integra_dou = set(), set()
+    for ficha in fichas:
+        if not ficha.get("pagina_pdf"):
+            continue
+        ident = str(ficha["id"])
+        raw = (ROOT / ficha["pagina_pdf"]).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != ficha["sha256"] or not raw.startswith(b"%PDF-"):
+            raise ValueError("Página do DOU divergente: " + ident)
+        if ident in index:
+            pdf_dou.add(ident)
+            if ficha["situacao"] == "inteiro_teor_conferido":
+                integra_dou.add(ident)
+    return dict(atos_com_pdf_sijut_ou_pagina_dou=len(pdf | pdf_dou),
+                atos_com_pagina_dou_no_lote=len(pdf_dou),
+                pendentes_inteiro_teor=sorted(set(pendentes) - {int(i) for i in integra_dou}),
+                atos_indexados=len(index), redacoes_conferidas=len(textos),
                 atos_com_pdf=len(pdf), arquivos_pdf=arquivos_pdf,
                 sem_corpo_ou_anexo=sorted(pendentes), erros=erros)
 
