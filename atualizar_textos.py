@@ -20,9 +20,7 @@ def save(path, data):
     tmp.write_bytes(data)
     tmp.replace(path)
 
-def collect(row):
-    ident = int(row["idAto"])
-    view = "vigente" if str(row.get("vigente")) == "1" else "original"
+def fetch_document(ident, view):
     url = f"{BASE}/{ident}/visao/{view}"
     with urllib.request.urlopen(url, timeout=30) as response:
         raw = response.read()
@@ -31,6 +29,22 @@ def collect(row):
         raise ValueError("Identidade ou disponibilidade publica divergente")
     if not any(str(segment.get("textoIntegra") or "").strip() for segment in doc.get("outrosSegmentos", []) if not segment.get("omitir")):
         raise ValueError("Sem segmentos de texto na resposta")
+    return url, raw, doc
+
+
+def collect(row, previous):
+    ident = int(row["idAto"])
+    preferred = "vigente" if str(row.get("vigente")) == "1" else "original"
+    view = preferred
+    try:
+        url, raw, doc = fetch_document(ident, view)
+    except (urllib.error.HTTPError, ValueError) as err:
+        fallback = (isinstance(err, urllib.error.HTTPError) and err.code == 406
+                    or str(err) == "Sem segmentos de texto na resposta")
+        if not fallback or preferred != "vigente" or previous.get("visao") == "vigente":
+            raise
+        view = "original"
+        url, raw, doc = fetch_document(ident, view)
     folder = ROOT / "textos" / str(int(row["anoAto"]))
     save(folder / f"{ident}.json.gz", gzip.compress(raw, mtime=0))
     heading = doc.get("epigrafeCompleta") or str(ident)
@@ -47,7 +61,7 @@ def collect(row):
         lines.extend(["    " + line for line in value.splitlines()] + [""])
     save(folder / f"{ident}.md", "\n".join(lines).encode())
     return dict(consulta=TODAY, fonte=url, sha256=hashlib.sha256(raw).hexdigest(),
-                integridade_informada=doc.get("integro"), visao=view)
+                integridade_informada=doc.get("integro"), visao=view, visao_preferida=preferred)
 
 def intercalar_reconsultas(fila, reconsultas, limite):
     """Reserva até 5% do lote para pendências elegíveis, sem repetir itens."""
@@ -81,13 +95,22 @@ def main():
     blocked = None
     def attempt(key):
         try:
-            return collect(rows[key]), None
+            return collect(rows[key], state.get(key, {})), None
         except (ValueError, OSError) as err:
             return None, err
 
     eligible = sorted((key for key in rows if state.get(key, {}).get("tentativa") != TODAY), key=priority)
     retries = [key for key in eligible if state.get(key, {}).get("erro")]
-    keys = intercalar_reconsultas(eligible, retries, args.limite)
+    # Primeiro percurso da recuperação. Reconsulta erros transitórios e 406 antes dos sem corpo.
+    recovery = sorted((key for key in rows if state.get(key, {}).get("erro")
+                       and not state[key].get("sha256") and not state[key].get("recuperacao_v1")),
+                      key=lambda key: (state[key]["erro"] == "Sem segmentos de texto na resposta", priority(key)))
+    if recovery:
+        new = [key for key in eligible if key not in state]
+        keys = list(dict.fromkeys(new[:max(1, args.limite // 10)] + recovery))[:args.limite]
+    else:
+        keys = intercalar_reconsultas(eligible, retries, args.limite)
+    recovery_keys = set(recovery)
     if not keys:
         print("Fila do dia concluída.")
         return
@@ -108,6 +131,8 @@ def main():
                 key = pending.pop(task)
                 record, err = task.result()
                 meta = state.setdefault(key, {})
+                if key in recovery_keys:
+                    meta["recuperacao_v1"] = TODAY
                 meta["tentativa"] = TODAY
                 if err is None:
                     meta.update(record)
@@ -124,6 +149,8 @@ def main():
     active = [state.get(key, {}) for key in rows]
     with_hash = sum(bool(item.get("sha256")) for item in active)
     coverage = {
+        "recuperacoes_pendentes_v1": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v1") for i in active),
+        "originais_com_visao_preferida_vigente": sum(i.get("visao") == "original" and i.get("visao_preferida") == "vigente" for i in active),
         "consulta": TODAY,
         "atos_no_indice": len(rows),
         "respostas_com_segmentos_e_hash": with_hash,
@@ -134,7 +161,7 @@ def main():
     save(ROOT / "cobertura-textos.json", (json.dumps(coverage, indent=2) + "\n").encode())
     print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
     if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)
-    if not ok:
+    if not ok and not all(state[key].get("erro") == "Sem segmentos de texto na resposta" for key in keys):
         raise SystemExit("Nenhum texto obtido. Conferir o relatorio de falhas.")
 if __name__ == "__main__":
     main()
