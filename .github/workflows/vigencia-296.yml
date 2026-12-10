@@ -17,10 +17,14 @@ jobs:
   conferir:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Obter os arquivos de conferência da branch principal
+        run: |
+          gh auth setup-git
+          git clone --filter=blob:none --sparse --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          git sparse-checkout set auditoria
       - run: python3 conferir_vigencia_296.py
       - name: Publicar conferência completa
         run: |
