@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - conferir_acervo.py
       - atualizar_indice.py
       - atualizar_textos.py
       - .github/workflows/indice.yml
@@ -26,7 +27,7 @@ jobs:
           git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
       - name: Reconciliar o índice oficial uma vez por dia
         run: |
-          if [[ "$(jq -r '.consulta // empty' cobertura.json 2>/dev/null || true)" != "$(date -u +%F)" || "$(jq -r '.diferenca' cobertura.json 2>/dev/null || true)" != 0 || "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+          if [[ "$(jq -r '.consulta // empty' cobertura.json 2>/dev/null || true)" != "$(date -u +%F)" || "$(jq -r '.diferenca' cobertura.json 2>/dev/null || true)" != 0 || "$GITHUB_EVENT_NAME" != schedule ]]; then
             python3 atualizar_indice.py
           fi
       - name: Publicar índice reconciliado
@@ -60,8 +61,12 @@ jobs:
               git pull --rebase origin main
               git push origin HEAD:main
             else
-              exit "$status"
+              if [[ "$status" != 0 ]]; then exit "$status"; fi
+              break
             fi
             if [[ "$status" != 0 ]]; then exit "$status"; fi
             
           done
+
+      - name: Conferir redações, hashes e contagem de atos com PDF
+        run: python3 conferir_acervo.py
