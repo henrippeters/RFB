@@ -1,0 +1,36 @@
+name: Validar cobertura temporal do índice
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 15 * * *'
+  push:
+    paths:
+      - conferir_temporal.py
+      - .github/workflows/temporal.yml
+permissions:
+  contents: write
+concurrency:
+  group: temporal-rfb
+  cancel-in-progress: false
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir a branch principal
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+      - run: python3 conferir_temporal.py
+      - name: Publicar relatório e evidências
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria/temporal
+          if ! git diff --cached --quiet; then
+            git commit -m "Registrar cobertura temporal do índice e exceções de versão"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
