@@ -57,16 +57,24 @@ def archive_attachments(row, view, preferred, err):
         source = f"{BASE}/{ident}/anexo/{number}"
         with urllib.request.urlopen(source, timeout=30) as response:
             data = response.read()
-        if not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
+            mime = response.headers.get_content_type()
+        name = info.get("nomeArquivoBinario") or ""
+        if data.startswith(b"%PDF-") and b"%%EOF" in data[-2048:]:
+            suffix, stored = ".pdf", data
+        elif (name.lower().endswith((".html", ".htm")) and mime == "text/html"
+              and b"<html" in data[:4096].lower() and b"</html>" in data.lower()):
+            suffix, stored = ".html.gz", gzip.compress(data, mtime=0)
+        else:
             raise ValueError("Anexo exige conferência de formato")
         digest = hashlib.sha256(data).hexdigest()
-        path = folder / f"{number}-{digest}.pdf"
-        save(path, data)
-        files[number] = dict(fonte=source, nome=info.get("nomeArquivoBinario"), sha256=digest, arquivo=path.relative_to(ROOT).as_posix())
+        path = folder / f"{number}-{digest}{suffix}"
+        save(path, stored)
+        files[number] = dict(fonte=source, nome=name, sha256=digest, arquivo=path.relative_to(ROOT).as_posix())
     raw_hash = hashlib.sha256(raw).hexdigest()
     save(folder / f"{view}-{raw_hash}.json.gz", gzip.compress(raw, mtime=0))
     return dict(consulta_anexos=TODAY, fonte_anexos=url, visao_anexos=view,
-                visao_preferida=preferred, sha256_ficha_anexos=raw_hash, anexos_pdf=list(files.values()))
+                visao_preferida=preferred, sha256_ficha_anexos=raw_hash, anexos_pdf=[v for v in files.values() if v['arquivo'].endswith('.pdf')],
+                anexos_html=[v for v in files.values() if v['arquivo'].endswith('.html.gz')])
 
 
 def collect(row, previous):
@@ -145,7 +153,8 @@ def main():
     retries = [key for key in eligible if state.get(key, {}).get("erro")]
     # Primeiro percurso da recuperação. Reconsulta erros transitórios e 406 antes dos sem corpo.
     recovery = sorted((key for key in rows if state.get(key, {}).get("erro")
-                       and not state[key].get("sha256") and not state[key].get("recuperacao_v2")),
+                       and not state[key].get("sha256") and (not state[key].get("recuperacao_v2")
+                       or (state[key]["erro"] == "Anexo exige conferência de formato" and not state[key].get("revisao_formato_html")))),
                       key=lambda key: (state[key]["erro"] == "Sem segmentos de texto na resposta", priority(key)))
     if recovery:
         new = [key for key in eligible if key not in state]
@@ -175,6 +184,8 @@ def main():
                 meta = state.setdefault(key, {})
                 if key in recovery_keys:
                     meta["recuperacao_v2"] = TODAY
+                    if meta.get("erro") == "Anexo exige conferência de formato":
+                        meta["revisao_formato_html"] = TODAY
                 meta["tentativa"] = TODAY
                 if err is None:
                     meta.update(record)
@@ -194,6 +205,7 @@ def main():
         "recuperacoes_pendentes_v2": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v2") for i in active),
         "originais_com_visao_preferida_vigente": sum(i.get("visao") == "original" and i.get("visao_preferida") == "vigente" for i in active),
         "sem_segmentos_com_pdf_oficial_arquivado": sum(bool(i.get("anexos_pdf")) and not i.get("sha256") for i in active),
+        "sem_segmentos_apenas_com_html_arquivado": sum(bool(i.get("anexos_html")) and not i.get("anexos_pdf") and not i.get("sha256") for i in active),
         "consulta": TODAY,
         "atos_no_indice": len(rows),
         "respostas_com_segmentos_e_hash": with_hash,
