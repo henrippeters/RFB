@@ -64,6 +64,10 @@ def archive_attachments(row, view, preferred, err):
         elif (name.lower().endswith((".html", ".htm")) and mime == "text/html"
               and b"<html" in data[:4096].lower() and b"</html>" in data.lower()):
             suffix, stored = ".html.gz", gzip.compress(data, mtime=0)
+        elif (name.lower().endswith(".doc") and data.startswith(bytes.fromhex("D0CF11E0A1B11AE1"))
+              and "WordDocument".encode("utf-16le") in data
+              and any(t.encode("utf-16le") in data for t in ("0Table", "1Table"))):
+            suffix, stored = ".doc", data
         else:
             raise ValueError("Anexo exige conferência de formato")
         digest = hashlib.sha256(data).hexdigest()
@@ -74,6 +78,7 @@ def archive_attachments(row, view, preferred, err):
     save(folder / f"{view}-{raw_hash}.json.gz", gzip.compress(raw, mtime=0))
     return dict(consulta_anexos=TODAY, fonte_anexos=url, visao_anexos=view,
                 visao_preferida=preferred, sha256_ficha_anexos=raw_hash, anexos_pdf=[v for v in files.values() if v['arquivo'].endswith('.pdf')],
+                anexos_doc=[v for v in files.values() if v['arquivo'].endswith('.doc')],
                 anexos_html=[v for v in files.values() if v['arquivo'].endswith('.html.gz')])
 
 
@@ -154,7 +159,7 @@ def main():
     # Primeiro percurso da recuperação. Reconsulta erros transitórios e 406 antes dos sem corpo.
     recovery = sorted((key for key in rows if state.get(key, {}).get("erro")
                        and not state[key].get("sha256") and (not state[key].get("recuperacao_v2")
-                       or (state[key]["erro"] == "Anexo exige conferência de formato" and not state[key].get("revisao_formato_html")))),
+                       or (state[key]["erro"] == "Anexo exige conferência de formato" and not state[key].get("revisao_formato_doc")))),
                       key=lambda key: (state[key]["erro"] == "Sem segmentos de texto na resposta", priority(key)))
     if recovery:
         new = [key for key in eligible if key not in state]
@@ -185,7 +190,7 @@ def main():
                 if key in recovery_keys:
                     meta["recuperacao_v2"] = TODAY
                     if meta.get("erro") == "Anexo exige conferência de formato":
-                        meta["revisao_formato_html"] = TODAY
+                        meta["revisao_formato_doc"] = TODAY
                 meta["tentativa"] = TODAY
                 if err is None:
                     meta.update(record)
@@ -205,6 +210,7 @@ def main():
         "recuperacoes_pendentes_v2": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v2") for i in active),
         "originais_com_visao_preferida_vigente": sum(i.get("visao") == "original" and i.get("visao_preferida") == "vigente" for i in active),
         "sem_segmentos_com_pdf_oficial_arquivado": sum(bool(i.get("anexos_pdf")) and not i.get("sha256") for i in active),
+        "sem_segmentos_apenas_com_doc_arquivado": sum(bool(i.get("anexos_doc")) and not (i.get("anexos_pdf") or i.get("anexos_html") or i.get("sha256")) for i in active),
         "sem_segmentos_apenas_com_html_arquivado": sum(bool(i.get("anexos_html")) and not i.get("anexos_pdf") and not i.get("sha256") for i in active),
         "consulta": TODAY,
         "atos_no_indice": len(rows),
