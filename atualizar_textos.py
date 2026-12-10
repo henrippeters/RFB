@@ -20,6 +20,12 @@ def save(path, data):
     tmp.write_bytes(data)
     tmp.replace(path)
 
+class AttachmentOnly(ValueError):
+    def __init__(self, url, raw, doc, attachments):
+        super().__init__("Sem segmentos de texto na resposta")
+        self.payload = url, raw, doc, attachments
+
+
 def fetch_document(ident, view):
     url = f"{BASE}/{ident}/visao/{view}"
     with urllib.request.urlopen(url, timeout=30) as response:
@@ -28,8 +34,39 @@ def fetch_document(ident, view):
     if doc.get("idAto") != ident or not doc.get("internet") or not doc.get("publicado"):
         raise ValueError("Identidade ou disponibilidade publica divergente")
     if not any(str(segment.get("textoIntegra") or "").strip() for segment in doc.get("outrosSegmentos", []) if not segment.get("omitir")):
+        attachments = []
+        for segment in doc.get("outrosSegmentos", []):
+            info = segment.get("arquivoBinario") or {}
+            if not segment.get("omitir") and segment.get("idAto") == ident and info.get("idArquivoBinario"):
+                attachments.append(info)
+        if attachments:
+            raise AttachmentOnly(url, raw, doc, attachments)
         raise ValueError("Sem segmentos de texto na resposta")
     return url, raw, doc
+
+
+def archive_attachments(row, view, preferred, err):
+    url, raw, doc, attachments = err.payload
+    ident = int(row["idAto"])
+    folder = ROOT / "textos" / str(int(row["anoAto"])) / f"{ident}-anexos"
+    files = {}
+    for info in attachments:
+        number = int(info["idArquivoBinario"])
+        if number in files:
+            continue
+        source = f"{BASE}/{ident}/anexo/{number}"
+        with urllib.request.urlopen(source, timeout=30) as response:
+            data = response.read()
+        if not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
+            raise ValueError("Anexo exige conferência de formato")
+        digest = hashlib.sha256(data).hexdigest()
+        path = folder / f"{number}-{digest}.pdf"
+        save(path, data)
+        files[number] = dict(fonte=source, nome=info.get("nomeArquivoBinario"), sha256=digest, arquivo=path.relative_to(ROOT).as_posix())
+    raw_hash = hashlib.sha256(raw).hexdigest()
+    save(folder / f"{view}-{raw_hash}.json.gz", gzip.compress(raw, mtime=0))
+    return dict(consulta_anexos=TODAY, fonte_anexos=url, visao_anexos=view,
+                visao_preferida=preferred, sha256_ficha_anexos=raw_hash, anexos_pdf=list(files.values()))
 
 
 def collect(row, previous):
@@ -38,13 +75,18 @@ def collect(row, previous):
     view = preferred
     try:
         url, raw, doc = fetch_document(ident, view)
+    except AttachmentOnly as err:
+        return archive_attachments(row, view, preferred, err)
     except (urllib.error.HTTPError, ValueError) as err:
         fallback = (isinstance(err, urllib.error.HTTPError) and err.code == 406
                     or str(err) == "Sem segmentos de texto na resposta")
         if not fallback or preferred != "vigente" or previous.get("visao") == "vigente":
             raise
         view = "original"
-        url, raw, doc = fetch_document(ident, view)
+        try:
+            url, raw, doc = fetch_document(ident, view)
+        except AttachmentOnly as err:
+            return archive_attachments(row, view, preferred, err)
     folder = ROOT / "textos" / str(int(row["anoAto"]))
     save(folder / f"{ident}.json.gz", gzip.compress(raw, mtime=0))
     heading = doc.get("epigrafeCompleta") or str(ident)
@@ -103,7 +145,7 @@ def main():
     retries = [key for key in eligible if state.get(key, {}).get("erro")]
     # Primeiro percurso da recuperação. Reconsulta erros transitórios e 406 antes dos sem corpo.
     recovery = sorted((key for key in rows if state.get(key, {}).get("erro")
-                       and not state[key].get("sha256") and not state[key].get("recuperacao_v1")),
+                       and not state[key].get("sha256") and not state[key].get("recuperacao_v2")),
                       key=lambda key: (state[key]["erro"] == "Sem segmentos de texto na resposta", priority(key)))
     if recovery:
         new = [key for key in eligible if key not in state]
@@ -132,7 +174,7 @@ def main():
                 record, err = task.result()
                 meta = state.setdefault(key, {})
                 if key in recovery_keys:
-                    meta["recuperacao_v1"] = TODAY
+                    meta["recuperacao_v2"] = TODAY
                 meta["tentativa"] = TODAY
                 if err is None:
                     meta.update(record)
@@ -149,8 +191,9 @@ def main():
     active = [state.get(key, {}) for key in rows]
     with_hash = sum(bool(item.get("sha256")) for item in active)
     coverage = {
-        "recuperacoes_pendentes_v1": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v1") for i in active),
+        "recuperacoes_pendentes_v2": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v2") for i in active),
         "originais_com_visao_preferida_vigente": sum(i.get("visao") == "original" and i.get("visao_preferida") == "vigente" for i in active),
+        "sem_segmentos_com_pdf_oficial_arquivado": sum(bool(i.get("anexos_pdf")) and not i.get("sha256") for i in active),
         "consulta": TODAY,
         "atos_no_indice": len(rows),
         "respostas_com_segmentos_e_hash": with_hash,
@@ -159,7 +202,7 @@ def main():
         "interrupcao_da_fonte": blocked,
     }
     save(ROOT / "cobertura-textos.json", (json.dumps(coverage, indent=2) + "\n").encode())
-    print(f"{ok} textos obtidos neste lote de {min(len(rows), args.limite)}")
+    print(f"{ok} respostas documentais arquivadas neste lote de {min(len(rows), args.limite)}")
     if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)
     if not ok and not all(state[key].get("erro") == "Sem segmentos de texto na resposta" for key in keys):
         raise SystemExit("Nenhum texto obtido. Conferir o relatorio de falhas.")
