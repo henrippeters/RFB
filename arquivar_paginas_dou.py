@@ -38,6 +38,7 @@ for (data, pagina), ids in sorted(paginas.items()):
     if codigo not in re.sub(r"\s+", "", texto):
         raise ValueError("Código de autenticação não corresponde à data e página: " + url)
     arquivo.write_bytes(raw)
+    arquivo.with_suffix('.txt').write_text(texto, encoding='utf8')
     registros.append(dict(data=data, pagina=pagina, secao=1, ids_referenciados=ids, fonte=url,
                           arquivo=arquivo.as_posix(), sha256=hashlib.sha256(raw).hexdigest()))
 (DESTINO / "paginas.json").write_text(json.dumps(registros, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
