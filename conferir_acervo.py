@@ -74,6 +74,14 @@ def verificar():
         if hashlib.sha256(raw).hexdigest() != ficha["sha256"] or not raw.startswith(b"%PDF-"):
             raise ValueError("Página do DOU divergente: " + ident)
         if ident in index:
+            if ficha.get("continuacao"):
+                cont = ficha["continuacao"]
+                if hashlib.sha256((ROOT / cont["arquivo"]).read_bytes()).hexdigest() != cont["sha256"]:
+                    raise ValueError("Continuação do DOU divergente: " + ident)
+            if ficha.get("transcricao"):
+                transcricao = (ROOT / ficha["transcricao"]).read_text(encoding="utf8")
+                if ficha["pagina_pdf"] not in transcricao or ficha["continuacao"]["arquivo"] not in transcricao:
+                    raise ValueError("Transcrição sem as duas fontes: " + ident)
             pdf_dou.add(ident)
             if ficha["situacao"] == "inteiro_teor_conferido":
                 integra_dou.add(ident)
