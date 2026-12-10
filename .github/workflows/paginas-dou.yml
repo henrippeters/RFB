@@ -11,14 +11,15 @@ jobs:
   arquivar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: |
-            /arquivar_paginas_dou.py
-            /auditoria/recuperacao-25-fichas-2026-12-10.json
-            /auditoria/dou/
-          sparse-checkout-cone-mode: false
+      - name: Abrir a branch principal
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
       - run: |
           if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
           python3 arquivar_paginas_dou.py
